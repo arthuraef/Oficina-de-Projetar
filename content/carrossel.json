@@ -1,7 +1,7 @@
 {
   "autoplay": true,
   "intervalo": 4,
-  "velocidade": 0.8,
+  "velocidade": 1.5,
   "mostrar_setas": true,
   "mostrar_indicadores": false,
   "pausar_no_hover": true,
